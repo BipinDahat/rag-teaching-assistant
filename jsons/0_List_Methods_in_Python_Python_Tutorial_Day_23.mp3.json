@@ -1,0 +1,2287 @@
+{
+  "chunks": [
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 0.0,
+      "end": 2.68,
+      "text": " So guys, we have come a long way in 100 days of code"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 2.68,
+      "end": 4.08,
+      "text": " and now we are going to see"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 4.08,
+      "end": 6.0,
+      "text": " what are the methods of the list"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 6.0,
+      "end": 8.0,
+      "text": " with which we can manipulate the list"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 8.0,
+      "end": 9.28,
+      "text": " Let's go to the computer screen"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 9.28,
+      "end": 10.4,
+      "text": " and let's get started"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 10.4,
+      "end": 19.68,
+      "text": " Intro"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 19.68,
+      "end": 21.76,
+      "text": " Now we are going to see the list methods"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 21.76,
+      "end": 25.28,
+      "text": " that what are the methods of the list"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 25.28,
+      "end": 29.28,
+      "text": " and we will understand how the list is manipulated"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 29.36,
+      "end": 30.880000000000003,
+      "text": " So suppose I have a list here"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 30.880000000000003,
+      "end": 33.92,
+      "text": " I write l is equal to 1, 2"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 33.92,
+      "end": 36.64,
+      "text": " let us say 4 and then 6"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 36.64,
+      "end": 38.64,
+      "text": " I will print l, the list will be printed"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 38.64,
+      "end": 39.92,
+      "text": " you all know this"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 39.92,
+      "end": 42.56,
+      "text": " But if I append l."
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 42.56,
+      "end": 44.32,
+      "text": " and then write 7"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 44.32,
+      "end": 45.84,
+      "text": " So what is append?"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 45.84,
+      "end": 47.44,
+      "text": " It is a method of the list"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 47.44,
+      "end": 48.8,
+      "text": " It is a method of the list"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 48.8,
+      "end": 51.6,
+      "text": " which at the end of this list will keep 7"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 51.6,
+      "end": 53.84,
+      "text": " So if I print l now"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 53.84,
+      "end": 55.68000000000001,
+      "text": " then my original list"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 55.68000000000001,
+      "end": 57.28,
+      "text": " has been changed"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 57.28,
+      "end": 59.2,
+      "text": " and now 7 is also there at the end"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 59.2,
+      "end": 60.32,
+      "text": " So what we can do"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 60.32,
+      "end": 62.32,
+      "text": " is we can add the element at the end of the list"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 62.32,
+      "end": 63.92,
+      "text": " with the help of append method"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 63.92,
+      "end": 64.64,
+      "text": " Okay?"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 64.64,
+      "end": 66.64,
+      "text": " There are many such methods of our list"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 66.64,
+      "end": 67.84,
+      "text": " Let's see them one by one"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 67.84,
+      "end": 70.56,
+      "text": " If I run l.sort here"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 70.56,
+      "end": 72.0,
+      "text": " and I do one thing"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 72.0,
+      "end": 75.2,
+      "text": " I put 11 at the start"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 75.2,
+      "end": 76.48,
+      "text": " and then put 45"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 76.48,
+      "end": 78.16,
+      "text": " What I will do is"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 78.16,
+      "end": 80.16,
+      "text": " I will run all the methods one by one"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 80.16,
+      "end": 82.0,
+      "text": " If I put l.sort here"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 82.0,
+      "end": 83.36,
+      "text": " like this, l.sort"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 83.36,
+      "end": 85.36,
+      "text": " I have not put a comma here"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 85.36,
+      "end": 86.56,
+      "text": " I will put a comma"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 86.56,
+      "end": 89.12,
+      "text": " If I do l.sort, then it will be sorted in my list"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 89.28,
+      "end": 91.44,
+      "text": " 1, 2, 4, 6, 11, 45"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 91.44,
+      "end": 92.4,
+      "text": " So what will happen here"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 92.4,
+      "end": 94.08,
+      "text": " It will be sorted in my increasing order"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 94.08,
+      "end": 96.16000000000001,
+      "text": " and ascending order"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 96.16000000000001,
+      "end": 98.64,
+      "text": " If I do reverse is equal to true"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 98.64,
+      "end": 101.76,
+      "text": " then it will be sorted in my descending order"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 101.76,
+      "end": 102.80000000000001,
+      "text": " So you can see here"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 102.80000000000001,
+      "end": 104.48,
+      "text": " First is the biggest, then the smallest"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 104.48,
+      "end": 105.60000000000001,
+      "text": " and so on"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 105.60000000000001,
+      "end": 106.4,
+      "text": " Okay?"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 106.4,
+      "end": 108.4,
+      "text": " So this is how we can do it"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 108.4,
+      "end": 110.16,
+      "text": " with the help of sort method"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 110.16,
+      "end": 111.36000000000001,
+      "text": " So you can see here"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 111.36000000000001,
+      "end": 112.32000000000001,
+      "text": " I have written this thing"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 112.32000000000001,
+      "end": 113.84,
+      "text": " After this, there is a reverse method"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 113.84,
+      "end": 114.72,
+      "text": " Okay?"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 114.72,
+      "end": 116.72,
+      "text": " l.reverse"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 117.44,
+      "end": 119.44,
+      "text": " What does l.reverse do?"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 119.44,
+      "end": 121.44,
+      "text": " It reverses our original list"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 121.44,
+      "end": 122.48,
+      "text": " That's about it"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 122.48,
+      "end": 123.12,
+      "text": " Okay?"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 123.12,
+      "end": 124.72,
+      "text": " So what does it do?"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 124.72,
+      "end": 126.48,
+      "text": " It reverses a list"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 126.48,
+      "end": 127.03999999999999,
+      "text": " Okay?"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 127.03999999999999,
+      "end": 128.24,
+      "text": " It changes the original list"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 128.24,
+      "end": 130.24,
+      "text": " Now l.index is a method"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 130.24,
+      "end": 132.88,
+      "text": " If I write l.index and I write 1"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 132.88,
+      "end": 134.88,
+      "text": " So it will give me the index of 1 in the list"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 134.88,
+      "end": 136.07999999999998,
+      "text": " which is 2"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 136.07999999999998,
+      "end": 136.72,
+      "text": " Okay?"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 136.72,
+      "end": 138.16,
+      "text": " So I have not printed here"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 138.16,
+      "end": 140.72,
+      "text": " Actually, I should print this"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 140.72,
+      "end": 143.36,
+      "text": " because it returns a value to me"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 143.36,
+      "end": 144.88,
+      "text": " and what will this value be?"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 144.88,
+      "end": 145.6,
+      "text": " It will be 2"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 145.6,
+      "end": 147.6,
+      "text": " See here, this is 2 value"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 147.6,
+      "end": 149.12,
+      "text": " 1 is on index 2"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 149.12,
+      "end": 151.35999999999999,
+      "text": " If I put one more 1 at the end"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 151.35999999999999,
+      "end": 152.4,
+      "text": " then what will it give me?"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 152.4,
+      "end": 153.44,
+      "text": " It will give me 2 only"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 153.44,
+      "end": 156.0,
+      "text": " which is the index of first occurrence"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 156.0,
+      "end": 156.56,
+      "text": " Okay?"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 156.56,
+      "end": 157.76,
+      "text": " So it is written here"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 157.76,
+      "end": 161.68,
+      "text": " This method returns the index of the first occurrence of the list item"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 161.68,
+      "end": 162.4,
+      "text": " Okay?"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 162.4,
+      "end": 163.51999999999998,
+      "text": " So this is one method"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 163.51999999999998,
+      "end": 165.76,
+      "text": " Now let's see what count method does"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 165.76,
+      "end": 166.48,
+      "text": " Okay?"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 166.48,
+      "end": 168.48,
+      "text": " What does count method do?"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 168.48,
+      "end": 171.04,
+      "text": " If I want to count how many times 1 is coming"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 171.04,
+      "end": 171.68,
+      "text": " Okay?"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 171.68,
+      "end": 172.95999999999998,
+      "text": " So I can count"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 172.95999999999998,
+      "end": 174.16,
+      "text": " 2 times are coming in this list"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 174.24,
+      "end": 175.6,
+      "text": " So 2 is seen here"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 175.6,
+      "end": 176.72,
+      "text": " If I put one more 1"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 176.72,
+      "end": 177.68,
+      "text": " then 3 will come here"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 177.68,
+      "end": 180.16,
+      "text": " because 1 is coming in this list 3 times"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 180.16,
+      "end": 180.72,
+      "text": " Okay?"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 180.72,
+      "end": 182.24,
+      "text": " So you will see 3 here"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 182.24,
+      "end": 183.68,
+      "text": " This was count method"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 183.68,
+      "end": 185.04,
+      "text": " After this, there is a copy method"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 185.04,
+      "end": 186.64,
+      "text": " But to explain the copy method"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 186.64,
+      "end": 187.92,
+      "text": " I want to show you one thing"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 187.92,
+      "end": 190.16,
+      "text": " If I do something like this"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 190.16,
+      "end": 192.16,
+      "text": " I say m is equal to l"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 192.16,
+      "end": 195.44,
+      "text": " Now I do m0 is equal to 0"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 195.44,
+      "end": 196.0,
+      "text": " Okay?"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 196.0,
+      "end": 197.68,
+      "text": " And after this I print l"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 197.68,
+      "end": 200.24,
+      "text": " So if you are coming from any other programming language"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 200.24,
+      "end": 204.72,
+      "text": " Or you will try to evaluate and manipulate it in very layman terms"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 204.72,
+      "end": 206.0,
+      "text": " You will say that l is a list"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 206.0,
+      "end": 206.8,
+      "text": " I printed it"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 206.8,
+      "end": 207.92000000000002,
+      "text": " This will be printed"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 207.92000000000002,
+      "end": 209.04000000000002,
+      "text": " Very good"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 209.04000000000002,
+      "end": 211.44,
+      "text": " Then you will say that I made another list named m"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 211.44,
+      "end": 213.84,
+      "text": " The content in it is as much as l"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 213.84,
+      "end": 216.88,
+      "text": " That is, the content in l will come in m"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 216.88,
+      "end": 219.68,
+      "text": " And after that, now because m has become a new list"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 219.68,
+      "end": 222.96,
+      "text": " I am telling you how a beginner will think"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 222.96,
+      "end": 223.76000000000002,
+      "text": " I am telling you this"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 223.76000000000002,
+      "end": 224.24,
+      "text": " Okay?"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 224.24,
+      "end": 224.88,
+      "text": " Keep in mind"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 224.88,
+      "end": 225.92000000000002,
+      "text": " It is right or wrong"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 225.92000000000002,
+      "end": 226.8,
+      "text": " We will talk later"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 226.8,
+      "end": 229.36,
+      "text": " m is equal to l"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 229.44000000000003,
+      "end": 230.32000000000002,
+      "text": " Someone will think like this"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 230.32000000000002,
+      "end": 231.84,
+      "text": " And then from m0 is equal to 0"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 231.84,
+      "end": 233.84,
+      "text": " He will think that I will change in the list of m"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 233.84,
+      "end": 235.12,
+      "text": " And l will remain like this"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 235.12,
+      "end": 237.28,
+      "text": " And expect that this thing will be printed again"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 238.0,
+      "end": 239.04000000000002,
+      "text": " But to your surprise"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 239.04000000000002,
+      "end": 239.76000000000002,
+      "text": " Now see"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 239.76000000000002,
+      "end": 241.28,
+      "text": " My original list has changed"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 241.28,
+      "end": 242.24,
+      "text": " So what happens here"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 242.24,
+      "end": 244.08,
+      "text": " When we do m is equal to l"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 244.08,
+      "end": 246.4,
+      "text": " So m is a reference of l"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 246.4,
+      "end": 246.8,
+      "text": " Okay?"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 246.8,
+      "end": 248.0,
+      "text": " The list is the same"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 248.72000000000003,
+      "end": 251.44000000000003,
+      "text": " The list that is made in the memory is the same"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 251.44000000000003,
+      "end": 254.16000000000003,
+      "text": " So now if you do m is equal to l here"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 254.16000000000003,
+      "end": 254.8,
+      "text": " So"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 254.8,
+      "end": 256.16,
+      "text": " And after that you will change m"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 256.16,
+      "end": 257.04,
+      "text": " So l will also change"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 257.04,
+      "end": 258.48,
+      "text": " Because you have made a reference"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 258.48,
+      "end": 261.04,
+      "text": " And such things are not recommended at all in the Python program"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 261.04,
+      "end": 261.6,
+      "text": " You don't do"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 262.16,
+      "end": 263.76,
+      "text": " Until and unless you know what you are doing"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 263.76,
+      "end": 264.0,
+      "text": " Okay?"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 264.0,
+      "end": 264.88,
+      "text": " If you are a beginner"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 264.88,
+      "end": 267.04,
+      "text": " Don't make a new list like this"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 267.04,
+      "end": 268.8,
+      "text": " You use the copy function"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 268.8,
+      "end": 271.28000000000003,
+      "text": " So if I write m is equal to l.copy"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 271.28000000000003,
+      "end": 272.0,
+      "text": " So what will it do?"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 272.0,
+      "end": 274.08000000000004,
+      "text": " It will make a copy of the list"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 274.08000000000004,
+      "end": 275.04,
+      "text": " And now that thing will happen"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 275.04,
+      "end": 276.08000000000004,
+      "text": " What you were expecting"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 276.08000000000004,
+      "end": 278.96000000000004,
+      "text": " That m is equal to 0"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 278.96000000000004,
+      "end": 280.64000000000004,
+      "text": " So only m will change"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 280.64000000000004,
+      "end": 281.84000000000003,
+      "text": " We did not change l"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 281.84000000000003,
+      "end": 282.88,
+      "text": " So l will remain the same"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 282.88,
+      "end": 283.52000000000004,
+      "text": " So see here"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 284.24,
+      "end": 284.88,
+      "text": " The same thing happened"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 284.88,
+      "end": 285.52000000000004,
+      "text": " Okay?"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 285.52000000000004,
+      "end": 287.6,
+      "text": " I hope you understood this thing"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 287.6,
+      "end": 289.84000000000003,
+      "text": " I have already told you the append method"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 289.84000000000003,
+      "end": 292.16,
+      "text": " I will tell you an extend method"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 292.16,
+      "end": 292.56,
+      "text": " Okay?"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 292.56,
+      "end": 294.32000000000005,
+      "text": " But before that I will tell you the insert method"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 294.32000000000005,
+      "end": 297.04,
+      "text": " If you want to insert in a given index"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 297.04,
+      "end": 297.92,
+      "text": " Then you can do it"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 297.92,
+      "end": 298.48,
+      "text": " Okay?"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 298.48,
+      "end": 299.68,
+      "text": " I will show you how"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 299.68,
+      "end": 301.12,
+      "text": " So I will comment out this thing"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 301.92,
+      "end": 302.88,
+      "text": " And what will I do here?"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 302.88,
+      "end": 305.36,
+      "text": " I will write l.insert"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 305.36,
+      "end": 308.8,
+      "text": " I want to insert 899 on one index"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 308.8,
+      "end": 311.52000000000004,
+      "text": " So the index of 899 in the new list will be 1"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 311.52000000000004,
+      "end": 311.76000000000005,
+      "text": " Okay?"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 311.76000000000005,
+      "end": 312.56,
+      "text": " So see 0,1"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 312.56,
+      "end": 314.72,
+      "text": " So in this way it will insert"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 315.28000000000003,
+      "end": 319.28000000000003,
+      "text": " That the index of 899 in the list will be 1"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 319.28000000000003,
+      "end": 320.0,
+      "text": " Okay?"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 320.0,
+      "end": 321.12,
+      "text": " I hope this is clear"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 321.12,
+      "end": 321.44000000000005,
+      "text": " Okay?"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 321.44000000000005,
+      "end": 322.48,
+      "text": " So here you can see"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 322.48,
+      "end": 325.44000000000005,
+      "text": " That by doing l.insert 1,899"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 325.44000000000005,
+      "end": 327.36,
+      "text": " 899 will come after 11"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 327.36,
+      "end": 328.88000000000005,
+      "text": " Because only then its index will be 1"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 329.44000000000005,
+      "end": 330.0,
+      "text": " Okay?"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 330.0,
+      "end": 331.44000000000005,
+      "text": " I hope you understood this thing"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 332.64000000000004,
+      "end": 333.76000000000005,
+      "text": " Last but not the least"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 333.76000000000005,
+      "end": 334.8,
+      "text": " Why am I saying this?"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 334.8,
+      "end": 336.0,
+      "text": " Last but not the least"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 336.0,
+      "end": 337.68,
+      "text": " You can use the extend method"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 337.68,
+      "end": 339.04,
+      "text": " There are many methods of list"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 339.04,
+      "end": 339.36,
+      "text": " Okay?"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 339.36,
+      "end": 339.84000000000003,
+      "text": " You"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 339.84000000000003,
+      "end": 341.92,
+      "text": " I mean even today I find some methods"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 341.92,
+      "end": 343.52000000000004,
+      "text": " Of some data type"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 343.52000000000004,
+      "end": 343.84000000000003,
+      "text": " In python"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 343.84000000000003,
+      "end": 344.24,
+      "text": " I say"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 344.32,
+      "end": 344.64,
+      "text": " Oh wow!"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 344.64,
+      "end": 345.6,
+      "text": " This also exists"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 345.6,
+      "end": 347.2,
+      "text": " So you will always learn new things"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 347.2,
+      "end": 348.88,
+      "text": " But what I am telling you here"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 348.88,
+      "end": 350.32,
+      "text": " The things that are written in the notes"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 350.32,
+      "end": 351.92,
+      "text": " All of them"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 351.92,
+      "end": 352.88,
+      "text": " You people"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 353.52,
+      "end": 354.72,
+      "text": " Always remember"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 354.72,
+      "end": 355.6,
+      "text": " Always understand this"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 355.6,
+      "end": 357.28000000000003,
+      "text": " Because that is the most important"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 357.28000000000003,
+      "end": 358.32,
+      "text": " And mostly used"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 358.32,
+      "end": 359.12,
+      "text": " Okay?"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 359.12,
+      "end": 359.84000000000003,
+      "text": " Great"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 359.84000000000003,
+      "end": 360.48,
+      "text": " With that said"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 360.48,
+      "end": 362.0,
+      "text": " I will make a new list"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 362.0,
+      "end": 363.28000000000003,
+      "text": " I say m is equal to"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 363.28000000000003,
+      "end": 367.68,
+      "text": " 900, 1000 and 1100"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 367.68,
+      "end": 368.72,
+      "text": " Assume I made this list"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 368.72,
+      "end": 370.08,
+      "text": " Now I say"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 370.08,
+      "end": 372.64,
+      "text": " l.extend"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 372.64,
+      "end": 373.52,
+      "text": " And I say m"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 373.91999999999996,
+      "end": 375.2,
+      "text": " So this means"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 375.2,
+      "end": 376.47999999999996,
+      "text": " Open m"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 376.47999999999996,
+      "end": 378.4,
+      "text": " And put it at the end of l"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 378.4,
+      "end": 379.76,
+      "text": " This is the simple meaning of this"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 379.76,
+      "end": 380.32,
+      "text": " Okay?"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 380.32,
+      "end": 381.2,
+      "text": " I will show you"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 381.2,
+      "end": 381.76,
+      "text": " I will run it"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 381.76,
+      "end": 382.79999999999995,
+      "text": " You will understand what I am saying"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 382.79999999999995,
+      "end": 383.91999999999996,
+      "text": " Open l"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 383.91999999999996,
+      "end": 385.44,
+      "text": " Bring the values inside it"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 385.44,
+      "end": 386.0,
+      "text": " And"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 386.0,
+      "end": 388.4,
+      "text": " Open m and put it at the end of l"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 388.4,
+      "end": 390.4,
+      "text": " Open m and put it at the end of l"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 390.4,
+      "end": 392.15999999999997,
+      "text": " It is simple"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 392.15999999999997,
+      "end": 393.2,
+      "text": " It is very simple"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 393.2,
+      "end": 395.59999999999997,
+      "text": " There is nothing confusing"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 395.59999999999997,
+      "end": 398.32,
+      "text": " 900, 1000 and 1100 will append at the end of this"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 398.32,
+      "end": 399.44,
+      "text": " By extending"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 399.44,
+      "end": 399.91999999999996,
+      "text": " Okay?"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 399.91999999999996,
+      "end": 402.64,
+      "text": " Now if you want to join two lists"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 402.71999999999997,
+      "end": 403.76,
+      "text": " And you want to concatenate"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 403.76,
+      "end": 404.96,
+      "text": " There is another way"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 404.96,
+      "end": 408.08,
+      "text": " Assume I want to make a k with l and m"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 408.08,
+      "end": 410.0,
+      "text": " And I say k is equal to l plus m"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 410.0,
+      "end": 412.24,
+      "text": " So the elements of both these lists"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 412.24,
+      "end": 413.2,
+      "text": " Will get concatenated"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 413.2,
+      "end": 414.8,
+      "text": " If I want l to not change"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 414.8,
+      "end": 415.91999999999996,
+      "text": " By extending l.extend"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 415.91999999999996,
+      "end": 416.96,
+      "text": " My l will change"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 416.96,
+      "end": 419.44,
+      "text": " But if I want a new list to be made"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 419.44,
+      "end": 420.8,
+      "text": " Merging l and m"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 420.8,
+      "end": 423.36,
+      "text": " Then I can do that by saying k is equal to l plus m"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 423.36,
+      "end": 424.88,
+      "text": " Now if I print k"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 424.88,
+      "end": 426.0,
+      "text": " Then what will happen?"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 426.0,
+      "end": 428.0,
+      "text": " If I print k"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 428.0,
+      "end": 430.08,
+      "text": " Then l and m will get concatenated"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 430.08,
+      "end": 430.71999999999997,
+      "text": " Will merge"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 430.71999999999997,
+      "end": 431.2,
+      "text": " Okay?"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 431.28,
+      "end": 433.28,
+      "text": " So by doing k is equal to l plus m"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 433.28,
+      "end": 434.15999999999997,
+      "text": " You see"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 434.15999999999997,
+      "end": 436.8,
+      "text": " That this thing is getting printed here"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 436.8,
+      "end": 437.44,
+      "text": " Okay?"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 437.44,
+      "end": 440.15999999999997,
+      "text": " So by doing k is equal to l plus m"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 440.15999999999997,
+      "end": 441.76,
+      "text": " L and m will merge"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 441.76,
+      "end": 444.64,
+      "text": " And the new list will be made with k"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 444.64,
+      "end": 445.28,
+      "text": " Okay?"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 445.28,
+      "end": 447.12,
+      "text": " I hope this thing is clear"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 447.12,
+      "end": 449.52,
+      "text": " You enjoyed listening to the methods of the list"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 449.52,
+      "end": 454.24,
+      "text": " And I hope you have understood this thing very well"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 454.24,
+      "end": 456.64,
+      "text": " If you have not accessed this playlist yet"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 456.64,
+      "end": 458.08,
+      "text": " Then do access it"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 458.08,
+      "end": 459.2,
+      "text": " Do it day by day"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 459.2,
+      "end": 461.2,
+      "text": " Accept the 100 days of code challenge"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 461.2,
+      "end": 463.2,
+      "text": " Many people were writing to me in the comments"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 463.2,
+      "end": 465.2,
+      "text": " That their streak has broken"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 465.2,
+      "end": 467.2,
+      "text": " They saw till day 12, day 10, day 11"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 467.2,
+      "end": 469.2,
+      "text": " And then missed for some reason"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 469.2,
+      "end": 471.2,
+      "text": " That's totally fine"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 471.2,
+      "end": 472.4,
+      "text": " Why? I will tell you"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 472.4,
+      "end": 474.4,
+      "text": " Because this is 100 days of code"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 474.4,
+      "end": 476.4,
+      "text": " And not 100 consecutive days of code"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 476.4,
+      "end": 478.4,
+      "text": " If you do 100 consecutive days of code"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 478.4,
+      "end": 480.4,
+      "text": " Brownie points for you, bonus for you"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 480.4,
+      "end": 481.2,
+      "text": " It's a very good thing"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 481.2,
+      "end": 482.4,
+      "text": " You will feel proud"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 482.4,
+      "end": 483.2,
+      "text": " But for some reason"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 483.2,
+      "end": 484.4,
+      "text": " You think for yourself"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 484.4,
+      "end": 485.59999999999997,
+      "text": " If you do it till day 11"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 485.59999999999997,
+      "end": 487.59999999999997,
+      "text": " And you have to go somewhere for 2 days"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 487.6,
+      "end": 489.6,
+      "text": " And you can't do it"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 489.6,
+      "end": 491.6,
+      "text": " Then that's totally fine"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 491.6,
+      "end": 493.6,
+      "text": " Because if you don't continue, then you will face a loss"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 493.6,
+      "end": 495.6,
+      "text": " But if you continue"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 495.6,
+      "end": 497.6,
+      "text": " And give yourself a new challenge"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 497.6,
+      "end": 499.6,
+      "text": " That I did it till day 11 consecutively"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 499.6,
+      "end": 501.6,
+      "text": " Now I will start it from day 12"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 501.6,
+      "end": 503.6,
+      "text": " And I will take it to 100 consecutively"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 503.6,
+      "end": 505.6,
+      "text": " Accept this challenge again"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 505.6,
+      "end": 507.6,
+      "text": " And I want to tell you one more thing"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 507.6,
+      "end": 509.6,
+      "text": " If due to any emergency"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 509.6,
+      "end": 511.6,
+      "text": " Something happened that you could not avoid"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 511.6,
+      "end": 513.6,
+      "text": " Like suppose you have an exam at school"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 513.6,
+      "end": 515.6,
+      "text": " Or suppose you have to go to give practical"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 515.6,
+      "end": 517.6,
+      "text": " Or suppose you have a job"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 517.6,
+      "end": 519.6,
+      "text": " Then you have a meeting and you come home at 10-11 pm"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 519.6,
+      "end": 521.6,
+      "text": " And the next day you have to go to office again at 9 am"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 521.6,
+      "end": 523.6,
+      "text": " That's totally understandable"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 523.6,
+      "end": 525.6,
+      "text": " You can give yourself a break for that day"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 525.6,
+      "end": 527.6,
+      "text": " But if you think"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 527.6,
+      "end": 529.6,
+      "text": " That I did it till day 11"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 529.6,
+      "end": 531.6,
+      "text": " And now my streak is broken"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 531.6,
+      "end": 533.6,
+      "text": " So I will not do it"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 533.6,
+      "end": 535.6,
+      "text": " So you can't take a bigger loss than that"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 535.6,
+      "end": 537.6,
+      "text": " You can't do a bigger stupidity than that"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 537.6,
+      "end": 539.6,
+      "text": " So with that said"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 539.6,
+      "end": 541.6,
+      "text": " You guys complete it"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 541.6,
+      "end": 543.6,
+      "text": " 100 days of code as long as you complete"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 543.6,
+      "end": 545.6,
+      "text": " It should be fine"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 545.6,
+      "end": 547.6,
+      "text": " You will be proud of yourself"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 547.6,
+      "end": 549.6,
+      "text": " That's it for now"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 549.6,
+      "end": 551.6,
+      "text": " Thank you so much for watching this video"
+    },
+    {
+      "number": "0",
+      "title": "List_Methods_in_Python_Python_Tutorial_Day_23",
+      "start": 551.6,
+      "end": 553.6,
+      "text": " And I will see you next time"
+    }
+  ],
+  "text": " So guys, we have come a long way in 100 days of code and now we are going to see what are the methods of the list with which we can manipulate the list Let's go to the computer screen and let's get started Intro Now we are going to see the list methods that what are the methods of the list and we will understand how the list is manipulated So suppose I have a list here I write l is equal to 1, 2 let us say 4 and then 6 I will print l, the list will be printed you all know this But if I append l. and then write 7 So what is append? It is a method of the list It is a method of the list which at the end of this list will keep 7 So if I print l now then my original list has been changed and now 7 is also there at the end So what we can do is we can add the element at the end of the list with the help of append method Okay? There are many such methods of our list Let's see them one by one If I run l.sort here and I do one thing I put 11 at the start and then put 45 What I will do is I will run all the methods one by one If I put l.sort here like this, l.sort I have not put a comma here I will put a comma If I do l.sort, then it will be sorted in my list 1, 2, 4, 6, 11, 45 So what will happen here It will be sorted in my increasing order and ascending order If I do reverse is equal to true then it will be sorted in my descending order So you can see here First is the biggest, then the smallest and so on Okay? So this is how we can do it with the help of sort method So you can see here I have written this thing After this, there is a reverse method Okay? l.reverse What does l.reverse do? It reverses our original list That's about it Okay? So what does it do? It reverses a list Okay? It changes the original list Now l.index is a method If I write l.index and I write 1 So it will give me the index of 1 in the list which is 2 Okay? So I have not printed here Actually, I should print this because it returns a value to me and what will this value be? It will be 2 See here, this is 2 value 1 is on index 2 If I put one more 1 at the end then what will it give me? It will give me 2 only which is the index of first occurrence Okay? So it is written here This method returns the index of the first occurrence of the list item Okay? So this is one method Now let's see what count method does Okay? What does count method do? If I want to count how many times 1 is coming Okay? So I can count 2 times are coming in this list So 2 is seen here If I put one more 1 then 3 will come here because 1 is coming in this list 3 times Okay? So you will see 3 here This was count method After this, there is a copy method But to explain the copy method I want to show you one thing If I do something like this I say m is equal to l Now I do m0 is equal to 0 Okay? And after this I print l So if you are coming from any other programming language Or you will try to evaluate and manipulate it in very layman terms You will say that l is a list I printed it This will be printed Very good Then you will say that I made another list named m The content in it is as much as l That is, the content in l will come in m And after that, now because m has become a new list I am telling you how a beginner will think I am telling you this Okay? Keep in mind It is right or wrong We will talk later m is equal to l Someone will think like this And then from m0 is equal to 0 He will think that I will change in the list of m And l will remain like this And expect that this thing will be printed again But to your surprise Now see My original list has changed So what happens here When we do m is equal to l So m is a reference of l Okay? The list is the same The list that is made in the memory is the same So now if you do m is equal to l here So And after that you will change m So l will also change Because you have made a reference And such things are not recommended at all in the Python program You don't do Until and unless you know what you are doing Okay? If you are a beginner Don't make a new list like this You use the copy function So if I write m is equal to l.copy So what will it do? It will make a copy of the list And now that thing will happen What you were expecting That m is equal to 0 So only m will change We did not change l So l will remain the same So see here The same thing happened Okay? I hope you understood this thing I have already told you the append method I will tell you an extend method Okay? But before that I will tell you the insert method If you want to insert in a given index Then you can do it Okay? I will show you how So I will comment out this thing And what will I do here? I will write l.insert I want to insert 899 on one index So the index of 899 in the new list will be 1 Okay? So see 0,1 So in this way it will insert That the index of 899 in the list will be 1 Okay? I hope this is clear Okay? So here you can see That by doing l.insert 1,899 899 will come after 11 Because only then its index will be 1 Okay? I hope you understood this thing Last but not the least Why am I saying this? Last but not the least You can use the extend method There are many methods of list Okay? You I mean even today I find some methods Of some data type In python I say Oh wow! This also exists So you will always learn new things But what I am telling you here The things that are written in the notes All of them You people Always remember Always understand this Because that is the most important And mostly used Okay? Great With that said I will make a new list I say m is equal to 900, 1000 and 1100 Assume I made this list Now I say l.extend And I say m So this means Open m And put it at the end of l This is the simple meaning of this Okay? I will show you I will run it You will understand what I am saying Open l Bring the values inside it And Open m and put it at the end of l Open m and put it at the end of l It is simple It is very simple There is nothing confusing 900, 1000 and 1100 will append at the end of this By extending Okay? Now if you want to join two lists And you want to concatenate There is another way Assume I want to make a k with l and m And I say k is equal to l plus m So the elements of both these lists Will get concatenated If I want l to not change By extending l.extend My l will change But if I want a new list to be made Merging l and m Then I can do that by saying k is equal to l plus m Now if I print k Then what will happen? If I print k Then l and m will get concatenated Will merge Okay? So by doing k is equal to l plus m You see That this thing is getting printed here Okay? So by doing k is equal to l plus m L and m will merge And the new list will be made with k Okay? I hope this thing is clear You enjoyed listening to the methods of the list And I hope you have understood this thing very well If you have not accessed this playlist yet Then do access it Do it day by day Accept the 100 days of code challenge Many people were writing to me in the comments That their streak has broken They saw till day 12, day 10, day 11 And then missed for some reason That's totally fine Why? I will tell you Because this is 100 days of code And not 100 consecutive days of code If you do 100 consecutive days of code Brownie points for you, bonus for you It's a very good thing You will feel proud But for some reason You think for yourself If you do it till day 11 And you have to go somewhere for 2 days And you can't do it Then that's totally fine Because if you don't continue, then you will face a loss But if you continue And give yourself a new challenge That I did it till day 11 consecutively Now I will start it from day 12 And I will take it to 100 consecutively Accept this challenge again And I want to tell you one more thing If due to any emergency Something happened that you could not avoid Like suppose you have an exam at school Or suppose you have to go to give practical Or suppose you have a job Then you have a meeting and you come home at 10-11 pm And the next day you have to go to office again at 9 am That's totally understandable You can give yourself a break for that day But if you think That I did it till day 11 And now my streak is broken So I will not do it So you can't take a bigger loss than that You can't do a bigger stupidity than that So with that said You guys complete it 100 days of code as long as you complete It should be fine You will be proud of yourself That's it for now Thank you so much for watching this video And I will see you next time"
+}

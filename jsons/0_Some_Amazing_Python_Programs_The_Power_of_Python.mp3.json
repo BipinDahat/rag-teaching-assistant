@@ -1,0 +1,1342 @@
+{
+  "chunks": [
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 0.0,
+      "end": 3.0,
+      "text": " Welcome back to 100 days of code"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 3.0,
+      "end": 6.0,
+      "text": " Today I want to tell you a story of my personal life"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 6.0,
+      "end": 10.0,
+      "text": " When I was in 2nd year of college, I knew C++ very well"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 10.0,
+      "end": 14.0,
+      "text": " I was doing coding, I knew coding, I knew HTML"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 14.0,
+      "end": 18.0,
+      "text": " But I was not able to work in any industry"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 18.0,
+      "end": 21.0,
+      "text": " May be I was not able to get any C++ project"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 21.0,
+      "end": 24.0,
+      "text": " Now I am not saying that C++ is a bad programming language"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 24.0,
+      "end": 28.0,
+      "text": " I have made many conditional related programs with the help of C++"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 28.0,
+      "end": 31.0,
+      "text": " I have done many other things like making a calculator"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 31.0,
+      "end": 34.0,
+      "text": " But I was not able to work in any industry"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 34.0,
+      "end": 42.0,
+      "text": " When I was introduced to Python, I did web scrapping, made GUIs, made PLAS applications and did a lot of freelancing"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 42.0,
+      "end": 48.0,
+      "text": " I consider Python as a language which taught me the use of programming"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 48.0,
+      "end": 55.0,
+      "text": " Why we give so much value to programming in industry and why programming is used so much in industry"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 55.0,
+      "end": 61.0,
+      "text": " In today's video, I am going to show you some programs which you will enjoy watching"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 61.0,
+      "end": 64.0,
+      "text": " You will say that it is fun to watch these programs"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 64.0,
+      "end": 68.0,
+      "text": " Because after watching these programs, you will understand the actual use of programming"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 68.0,
+      "end": 70.0,
+      "text": " Why programming is used"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 70.0,
+      "end": 75.0,
+      "text": " I will tell you 5 programs today and you will enjoy watching them"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 75.0,
+      "end": 77.0,
+      "text": " Some of them are very amazing games"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 77.0,
+      "end": 81.0,
+      "text": " There is a Jarvis virtual assistant which works on your map"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 81.0,
+      "end": 84.0,
+      "text": " It shows you what you say and what commands you give"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 84.0,
+      "end": 89.0,
+      "text": " The biggest reason to make this course is that there are many new things in Python"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 89.0,
+      "end": 93.0,
+      "text": " There are many new approaches which I want to tell you"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 93.0,
+      "end": 96.0,
+      "text": " This brand new course will touch all those things"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 96.0,
+      "end": 98.0,
+      "text": " For example, Valorous operator has come in Python"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 98.0,
+      "end": 100.0,
+      "text": " There are many other additions"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 100.0,
+      "end": 102.0,
+      "text": " There are many easy ways to do things"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 102.0,
+      "end": 105.0,
+      "text": " We will cover all these things in this course"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 105.0,
+      "end": 110.0,
+      "text": " I will teach you Python so well that a snake can walk on its map"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 110.0,
+      "end": 114.0,
+      "text": " You will be able to run Python on your map by programming"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 114.0,
+      "end": 116.0,
+      "text": " You will be able to do whatever you want"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 116.0,
+      "end": 119.0,
+      "text": " Let's go to the showcase and I will show you my programs"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 119.0,
+      "end": 121.0,
+      "text": " Which I made with the help of Python"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 131.0,
+      "end": 136.0,
+      "text": " The first program I want to show you is Jarvis virtual assistant"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 136.0,
+      "end": 141.0,
+      "text": " This program takes your commands and after taking your commands"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 141.0,
+      "end": 143.0,
+      "text": " It does some work and shows"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 156.0,
+      "end": 159.0,
+      "text": " As you can see, it has opened YouTube"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 159.0,
+      "end": 161.0,
+      "text": " It is a very cool program"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 161.0,
+      "end": 164.0,
+      "text": " You give it a command and it finishes the task"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 165.0,
+      "end": 171.0,
+      "text": " The next program I want to show you is our love calculator"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 171.0,
+      "end": 176.0,
+      "text": " It is an amazing calculator that shows how much love there is between two people"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 176.0,
+      "end": 182.0,
+      "text": " Obviously, it will not tell you accurately how much love there is between you and your partner"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 182.0,
+      "end": 184.0,
+      "text": " You all know it"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 184.0,
+      "end": 188.0,
+      "text": " But in a fun way, we made this program using a random module"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 189.0,
+      "end": 192.0,
+      "text": " If we put two names, it will tell us the love percentage"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 192.0,
+      "end": 194.0,
+      "text": " How much love there is between two people"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 194.0,
+      "end": 196.0,
+      "text": " Let's try it out"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 196.0,
+      "end": 200.0,
+      "text": " I will put Harry in the name and I will put Payal in the name of the partner"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 200.0,
+      "end": 202.0,
+      "text": " I calculate 97%"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 202.0,
+      "end": 204.0,
+      "text": " Okay, great"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 204.0,
+      "end": 206.0,
+      "text": " Now, let's say I write here"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 206.0,
+      "end": 209.0,
+      "text": " Let's say I write Sanskriti here"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 209.0,
+      "end": 211.0,
+      "text": " So 0-3 comes here"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 211.0,
+      "end": 213.0,
+      "text": " I wrote 3%"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 213.0,
+      "end": 215.0,
+      "text": " It means I should stay away from girls named Sanskriti"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 215.0,
+      "end": 217.0,
+      "text": " Boys named Harry"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 217.0,
+      "end": 220.0,
+      "text": " So this is a very fun calculator"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 220.0,
+      "end": 222.0,
+      "text": " I hope you will enjoy running it"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 222.0,
+      "end": 226.0,
+      "text": " The next program I want to show you is the face recognition program"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 226.0,
+      "end": 229.0,
+      "text": " Which uses the Harkascade algorithm"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 229.0,
+      "end": 232.0,
+      "text": " Basically, it tells in an image where the face is"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 232.0,
+      "end": 233.0,
+      "text": " Where is the face"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 233.0,
+      "end": 235.0,
+      "text": " This is a face detection algorithm"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 235.0,
+      "end": 238.0,
+      "text": " So here you see in the face of Robert Downey Jr."
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 238.0,
+      "end": 241.0,
+      "text": " It will tell where the actual face is hidden"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 241.0,
+      "end": 243.0,
+      "text": " The picture will tell where the face is hidden"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 243.0,
+      "end": 245.0,
+      "text": " So I run it for 1.jpg file"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 245.0,
+      "end": 249.0,
+      "text": " You can run it on your favorite file"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 249.0,
+      "end": 251.0,
+      "text": " So I run it here"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 251.0,
+      "end": 256.0,
+      "text": " After running, you see it has detected all the faces from this image"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 256.0,
+      "end": 259.0,
+      "text": " So I can run it for different images"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 259.0,
+      "end": 261.0,
+      "text": " It is not necessary that it will work for one image"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 261.0,
+      "end": 263.0,
+      "text": " It is working for different images"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 263.0,
+      "end": 265.0,
+      "text": " It was a very fun program"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 265.0,
+      "end": 267.0,
+      "text": " It was fun to make it"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 267.0,
+      "end": 269.0,
+      "text": " Our next project is the Flappy Bird game"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 269.0,
+      "end": 271.0,
+      "text": " Which is probably someone"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 271.0,
+      "end": 274.0,
+      "text": " Someone who has not played this game"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 274.0,
+      "end": 276.0,
+      "text": " Basically, it is a very good game"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 276.0,
+      "end": 278.0,
+      "text": " We play a lot on our phones"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 278.0,
+      "end": 283.0,
+      "text": " But here you can play a game made by your hands on your computer"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 283.0,
+      "end": 285.0,
+      "text": " Flappy Bird"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 285.0,
+      "end": 287.0,
+      "text": " I can play it"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 287.0,
+      "end": 289.0,
+      "text": " See, I am playing it here"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 289.0,
+      "end": 291.0,
+      "text": " And it will be fun to play it"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 291.0,
+      "end": 293.0,
+      "text": " So the fifth"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 293.0,
+      "end": 295.0,
+      "text": " Last but not the least"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 295.0,
+      "end": 297.0,
+      "text": " I have made many other projects"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 297.0,
+      "end": 299.0,
+      "text": " But this is something I want to showcase"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 299.0,
+      "end": 301.0,
+      "text": " How to make a snake game in Python"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 301.0,
+      "end": 303.0,
+      "text": " I will play this game and show you"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 303.0,
+      "end": 305.0,
+      "text": " As you can see"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 305.0,
+      "end": 307.0,
+      "text": " This is our black snake"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 307.0,
+      "end": 309.0,
+      "text": " This is our red snake"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 309.0,
+      "end": 311.0,
+      "text": " I know it can be done better"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 311.0,
+      "end": 313.0,
+      "text": " By changing the image"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 313.0,
+      "end": 315.0,
+      "text": " But here I made logic"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 315.0,
+      "end": 317.0,
+      "text": " And see I am playing it"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 317.0,
+      "end": 319.0,
+      "text": " I will break the high score of 90"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 319.0,
+      "end": 321.0,
+      "text": " I can make a lot of scores"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 321.0,
+      "end": 323.0,
+      "text": " I will tell you"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 323.0,
+      "end": 325.0,
+      "text": " I am a very dangerous hardcore gamer"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 325.0,
+      "end": 327.0,
+      "text": " You can see"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 327.0,
+      "end": 329.0,
+      "text": " The score is 90"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 329.0,
+      "end": 331.0,
+      "text": " I don't want to get out"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 331.0,
+      "end": 333.0,
+      "text": " I want to get out"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 333.0,
+      "end": 335.0,
+      "text": " I made a score of 100"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 335.0,
+      "end": 337.0,
+      "text": " It's fun to play a game made by your hands"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 337.0,
+      "end": 339.0,
+      "text": " It's fun to play a game made by your hands"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 339.0,
+      "end": 341.0,
+      "text": " I just want to tell you"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 341.0,
+      "end": 343.0,
+      "text": " In the coming videos"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 343.0,
+      "end": 345.0,
+      "text": " We are going to do something like this"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 345.0,
+      "end": 347.0,
+      "text": " I will tell you"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 347.0,
+      "end": 349.0,
+      "text": " And it will be fun"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 349.0,
+      "end": 351.0,
+      "text": " Because we will not make only these projects"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 351.0,
+      "end": 353.0,
+      "text": " We will make many such projects"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 353.0,
+      "end": 355.0,
+      "text": " In which we will be converting our ideas into reality"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 355.0,
+      "end": 357.0,
+      "text": " Now all this"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 357.0,
+      "end": 359.0,
+      "text": " I am going to give you"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 359.0,
+      "end": 361.0,
+      "text": " I want you to"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 361.0,
+      "end": 363.0,
+      "text": " Run all these codes"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 363.0,
+      "end": 365.0,
+      "text": " In your system"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 365.0,
+      "end": 367.0,
+      "text": " Whether you are able to run it or not"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 367.0,
+      "end": 369.0,
+      "text": " But run them"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 369.0,
+      "end": 371.0,
+      "text": " All the modules I have imported"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 371.0,
+      "end": 373.0,
+      "text": " You install them"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 373.0,
+      "end": 375.0,
+      "text": " By installing pip"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 375.0,
+      "end": 377.0,
+      "text": " If not now then when we go to the module chapter"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 377.0,
+      "end": 379.0,
+      "text": " Install pip and run them again"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 379.0,
+      "end": 381.0,
+      "text": " If you are not able to run them"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 381.0,
+      "end": 383.0,
+      "text": " I hope you will not have any problem"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 383.0,
+      "end": 385.0,
+      "text": " And if not"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 385.0,
+      "end": 387.0,
+      "text": " We will progress gradually in this course"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 387.0,
+      "end": 389.0,
+      "text": " And come back to this program"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 389.0,
+      "end": 391.0,
+      "text": " And see what was the mistake"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 391.0,
+      "end": 393.0,
+      "text": " I got no module error"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 393.0,
+      "end": 395.0,
+      "text": " Can I fix it or run it again"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 395.0,
+      "end": 397.0,
+      "text": " It's not like you have to do everything in this video"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 397.0,
+      "end": 399.0,
+      "text": " I hope you will enjoy"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 399.0,
+      "end": 401.0,
+      "text": " In taking these five programs"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 401.0,
+      "end": 403.0,
+      "text": " Keep them with you"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 403.0,
+      "end": 405.0,
+      "text": " And as we learn"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 405.0,
+      "end": 407.0,
+      "text": " We will learn further"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 407.0,
+      "end": 409.0,
+      "text": " You will do it more easily and well"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 409.0,
+      "end": 411.0,
+      "text": " All these programs"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 411.0,
+      "end": 413.0,
+      "text": " I am giving you here"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 413.0,
+      "end": 415.0,
+      "text": " All the five programs"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 415.0,
+      "end": 417.0,
+      "text": " Which I have shown you"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 417.0,
+      "end": 419.0,
+      "text": " They are present here"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 419.0,
+      "end": 421.0,
+      "text": " You can run them on your machine"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 421.0,
+      "end": 423.0,
+      "text": " And you will enjoy a lot"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 423.0,
+      "end": 425.0,
+      "text": " Some of them are using windows api"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 425.0,
+      "end": 427.0,
+      "text": " So it will run in windows"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 427.0,
+      "end": 429.0,
+      "text": " Like javis virtual assistant"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 429.0,
+      "end": 431.0,
+      "text": " You can do it in mac or linux"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 431.0,
+      "end": 433.0,
+      "text": " But we will do this thing"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 433.0,
+      "end": 435.0,
+      "text": " When we will go a little further in the course"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 435.0,
+      "end": 437.0,
+      "text": " You run all these programs"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 437.0,
+      "end": 439.0,
+      "text": " And you will also enjoy"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 439.0,
+      "end": 441.0,
+      "text": " But don't try to recreate them now"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 441.0,
+      "end": 443.0,
+      "text": " Don't think that I have learned so much"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 443.0,
+      "end": 445.0,
+      "text": " Now I will make them from scratch"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 445.0,
+      "end": 447.0,
+      "text": " Change things"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 447.0,
+      "end": 449.0,
+      "text": " If you do this, then you will get a little frustration"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 449.0,
+      "end": 451.0,
+      "text": " Because what you don't know"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 451.0,
+      "end": 453.0,
+      "text": " You will try to do it"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 453.0,
+      "end": 455.0,
+      "text": " So we will make all these things"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 455.0,
+      "end": 457.0,
+      "text": " I will make more dangerous programs"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 457.0,
+      "end": 459.0,
+      "text": " I will show you"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 459.0,
+      "end": 461.0,
+      "text": " So you just give me a little time"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 461.0,
+      "end": 463.0,
+      "text": " Keep this 100 days of code journey"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 463.0,
+      "end": 465.0,
+      "text": " And you will also enjoy"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 465.0,
+      "end": 467.0,
+      "text": " So this link of rappel"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 467.0,
+      "end": 469.0,
+      "text": " You will get it in the description"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 469.0,
+      "end": 471.0,
+      "text": " And one more thing I would like to tell you"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 471.0,
+      "end": 473.0,
+      "text": " And that is"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 473.0,
+      "end": 475.0,
+      "text": " If you have not accessed the playlist"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 475.0,
+      "end": 477.0,
+      "text": " Then access it now"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 477.0,
+      "end": 479.0,
+      "text": " Because all the videos are going to be in this playlist"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 479.0,
+      "end": 481.0,
+      "text": " And if you bookmark this playlist"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 481.0,
+      "end": 483.0,
+      "text": " And you will not save"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 483.0,
+      "end": 485.0,
+      "text": " Then maybe you will miss"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 485.0,
+      "end": 487.0,
+      "text": " I don't want you to miss any day"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 487.0,
+      "end": 489.0,
+      "text": " Bookmark this playlist"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 489.0,
+      "end": 491.0,
+      "text": " And in the coming days"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 491.0,
+      "end": 493.0,
+      "text": " We are going to do a lot of things"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 493.0,
+      "end": 495.0,
+      "text": " Enjoyable"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 495.0,
+      "end": 497.0,
+      "text": " Until then you take care of yourself"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 497.0,
+      "end": 499.0,
+      "text": " And I will see you next time"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 501.0,
+      "end": 505.0,
+      "text": " Music"
+    },
+    {
+      "number": "0",
+      "title": "Some_Amazing_Python_Programs_The_Power_of_Python",
+      "start": 505.0,
+      "end": 517.0,
+      "text": " Music"
+    }
+  ],
+  "text": " Welcome back to 100 days of code Today I want to tell you a story of my personal life When I was in 2nd year of college, I knew C++ very well I was doing coding, I knew coding, I knew HTML But I was not able to work in any industry May be I was not able to get any C++ project Now I am not saying that C++ is a bad programming language I have made many conditional related programs with the help of C++ I have done many other things like making a calculator But I was not able to work in any industry When I was introduced to Python, I did web scrapping, made GUIs, made PLAS applications and did a lot of freelancing I consider Python as a language which taught me the use of programming Why we give so much value to programming in industry and why programming is used so much in industry In today's video, I am going to show you some programs which you will enjoy watching You will say that it is fun to watch these programs Because after watching these programs, you will understand the actual use of programming Why programming is used I will tell you 5 programs today and you will enjoy watching them Some of them are very amazing games There is a Jarvis virtual assistant which works on your map It shows you what you say and what commands you give The biggest reason to make this course is that there are many new things in Python There are many new approaches which I want to tell you This brand new course will touch all those things For example, Valorous operator has come in Python There are many other additions There are many easy ways to do things We will cover all these things in this course I will teach you Python so well that a snake can walk on its map You will be able to run Python on your map by programming You will be able to do whatever you want Let's go to the showcase and I will show you my programs Which I made with the help of Python The first program I want to show you is Jarvis virtual assistant This program takes your commands and after taking your commands It does some work and shows As you can see, it has opened YouTube It is a very cool program You give it a command and it finishes the task The next program I want to show you is our love calculator It is an amazing calculator that shows how much love there is between two people Obviously, it will not tell you accurately how much love there is between you and your partner You all know it But in a fun way, we made this program using a random module If we put two names, it will tell us the love percentage How much love there is between two people Let's try it out I will put Harry in the name and I will put Payal in the name of the partner I calculate 97% Okay, great Now, let's say I write here Let's say I write Sanskriti here So 0-3 comes here I wrote 3% It means I should stay away from girls named Sanskriti Boys named Harry So this is a very fun calculator I hope you will enjoy running it The next program I want to show you is the face recognition program Which uses the Harkascade algorithm Basically, it tells in an image where the face is Where is the face This is a face detection algorithm So here you see in the face of Robert Downey Jr. It will tell where the actual face is hidden The picture will tell where the face is hidden So I run it for 1.jpg file You can run it on your favorite file So I run it here After running, you see it has detected all the faces from this image So I can run it for different images It is not necessary that it will work for one image It is working for different images It was a very fun program It was fun to make it Our next project is the Flappy Bird game Which is probably someone Someone who has not played this game Basically, it is a very good game We play a lot on our phones But here you can play a game made by your hands on your computer Flappy Bird I can play it See, I am playing it here And it will be fun to play it So the fifth Last but not the least I have made many other projects But this is something I want to showcase How to make a snake game in Python I will play this game and show you As you can see This is our black snake This is our red snake I know it can be done better By changing the image But here I made logic And see I am playing it I will break the high score of 90 I can make a lot of scores I will tell you I am a very dangerous hardcore gamer You can see The score is 90 I don't want to get out I want to get out I made a score of 100 It's fun to play a game made by your hands It's fun to play a game made by your hands I just want to tell you In the coming videos We are going to do something like this I will tell you And it will be fun Because we will not make only these projects We will make many such projects In which we will be converting our ideas into reality Now all this I am going to give you I want you to Run all these codes In your system Whether you are able to run it or not But run them All the modules I have imported You install them By installing pip If not now then when we go to the module chapter Install pip and run them again If you are not able to run them I hope you will not have any problem And if not We will progress gradually in this course And come back to this program And see what was the mistake I got no module error Can I fix it or run it again It's not like you have to do everything in this video I hope you will enjoy In taking these five programs Keep them with you And as we learn We will learn further You will do it more easily and well All these programs I am giving you here All the five programs Which I have shown you They are present here You can run them on your machine And you will enjoy a lot Some of them are using windows api So it will run in windows Like javis virtual assistant You can do it in mac or linux But we will do this thing When we will go a little further in the course You run all these programs And you will also enjoy But don't try to recreate them now Don't think that I have learned so much Now I will make them from scratch Change things If you do this, then you will get a little frustration Because what you don't know You will try to do it So we will make all these things I will make more dangerous programs I will show you So you just give me a little time Keep this 100 days of code journey And you will also enjoy So this link of rappel You will get it in the description And one more thing I would like to tell you And that is If you have not accessed the playlist Then access it now Because all the videos are going to be in this playlist And if you bookmark this playlist And you will not save Then maybe you will miss I don't want you to miss any day Bookmark this playlist And in the coming days We are going to do a lot of things Enjoyable Until then you take care of yourself And I will see you next time Music Music"
+}

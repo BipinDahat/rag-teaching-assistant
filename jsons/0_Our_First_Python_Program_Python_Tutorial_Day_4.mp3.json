@@ -1,0 +1,1216 @@
+{
+  "chunks": [
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 0.0,
+      "end": 3.2800000000000002,
+      "text": " Guys, welcome back to 100 days of code."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 3.2800000000000002,
+      "end": 9.4,
+      "text": " In today's video, we'll write our first python program."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 9.4,
+      "end": 13.68,
+      "text": " Because this is going to be a python program in which we'll understand each line."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 13.68,
+      "end": 17.080000000000002,
+      "text": " We'll have a complete understanding of what's happening in our python program."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 17.080000000000002,
+      "end": 19.64,
+      "text": " And we're going to write it from scratch."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 19.64,
+      "end": 23.76,
+      "text": " In the coming videos, we'll write very dangerous python programs from scratch."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 23.76,
+      "end": 25.560000000000002,
+      "text": " But this is going to be our first program."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 25.560000000000002,
+      "end": 28.2,
+      "text": " Let's go to the computer screen and let's get started."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 30.0,
+      "end": 42.56,
+      "text": " So I'm in my day 4 Apple and today we're going to write our first program."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 42.56,
+      "end": 45.96,
+      "text": " We had already written our first program."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 45.96,
+      "end": 47.8,
+      "text": " In fact, we have written many programs."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 47.8,
+      "end": 53.64,
+      "text": " But this is going to be the program that I'm going to write character by character, word by word from scratch."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 53.64,
+      "end": 55.120000000000005,
+      "text": " So it has a different feeling."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 55.120000000000005,
+      "end": 56.8,
+      "text": " So what do you guys do first?"
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 56.8,
+      "end": 57.8,
+      "text": " Write print."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 57.8,
+      "end": 61.0,
+      "text": " Now let me tell you what is print in python programming."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 61.0,
+      "end": 62.48,
+      "text": " Print is a function."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 62.48,
+      "end": 63.48,
+      "text": " What is a function?"
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 63.48,
+      "end": 66.8,
+      "text": " Function is basically used to perform some tasks."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 66.8,
+      "end": 69.8,
+      "text": " Print is a function to invoke any function."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 69.8,
+      "end": 73.72,
+      "text": " We use our parentheses in this way."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 73.72,
+      "end": 80.24,
+      "text": " As you can see, after writing print, I opened a parenthesis here."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 80.24,
+      "end": 82.32,
+      "text": " And after that, I can close it in this way."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 82.32,
+      "end": 85.2,
+      "text": " And whatever I write in it, I will get it printed."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 85.32000000000001,
+      "end": 88.60000000000001,
+      "text": " Suppose I write 7 here, then I will get 7 printed here."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 88.60000000000001,
+      "end": 90.24000000000001,
+      "text": " But do you know what we will do?"
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 90.24000000000001,
+      "end": 91.60000000000001,
+      "text": " We will write hello world."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 91.60000000000001,
+      "end": 94.84,
+      "text": " And you must have heard that hello world is python programming."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 94.84,
+      "end": 101.80000000000001,
+      "text": " When any code is written in any programming language, the first program that is written is of hello world."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 101.80000000000001,
+      "end": 105.92,
+      "text": " Now you guys see here that as soon as I wrote print hello world, a red line came."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 105.92,
+      "end": 107.60000000000001,
+      "text": " What is this? Invalid syntax."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 107.60000000000001,
+      "end": 109.24000000000001,
+      "text": " Let's run it."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 109.24000000000001,
+      "end": 111.04,
+      "text": " What is this? From the initial error?"
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 111.04,
+      "end": 113.04,
+      "text": " Yes, do it from the initial error."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 113.04,
+      "end": 115.0,
+      "text": " We will learn only when we eat dhokras."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 115.0,
+      "end": 117.48,
+      "text": " So here you guys see I wrote print hello world."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 117.48,
+      "end": 119.0,
+      "text": " I got an error."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 119.0,
+      "end": 120.48,
+      "text": " Do you know why this error came?"
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 120.48,
+      "end": 126.48,
+      "text": " When you use print in python, you have to give it a valid object."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 126.48,
+      "end": 129.12,
+      "text": " Hello world is not a valid object in the eyes of python."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 129.12,
+      "end": 132.04,
+      "text": " Python says that I do not know what hello world is."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 132.04,
+      "end": 135.6,
+      "text": " Yes, but if you enclose that thing in a double quote,"
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 135.6,
+      "end": 138.92000000000002,
+      "text": " then python programming knows that you are talking about a string."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 138.92000000000002,
+      "end": 139.96,
+      "text": " Hello world is a string."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 139.96,
+      "end": 141.16,
+      "text": " And let's run it and see."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 141.16,
+      "end": 143.35999999999999,
+      "text": " And we have written our first program."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 143.35999999999999,
+      "end": 145.35999999999999,
+      "text": " We are getting to see hello world."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 145.35999999999999,
+      "end": 146.56,
+      "text": " You guys are seeing the output."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 146.56,
+      "end": 148.07999999999998,
+      "text": " We are getting to see hello world."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 148.07999999999998,
+      "end": 149.04,
+      "text": " Clap."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 149.04,
+      "end": 151.44,
+      "text": " Write congratulations in the comment for yourself and for me."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 151.44,
+      "end": 155.44,
+      "text": " This is the first program that we have written character by character."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 155.44,
+      "end": 156.76,
+      "text": " Very good."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 156.76,
+      "end": 158.07999999999998,
+      "text": " So far so good."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 158.07999999999998,
+      "end": 162.72,
+      "text": " If I write print and then I write 5 and then I run,"
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 162.72,
+      "end": 166.88,
+      "text": " then first of all I will get hello world and then I will get 5."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 166.88,
+      "end": 169.24,
+      "text": " We had run python in terminal."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 169.24,
+      "end": 177.04000000000002,
+      "text": " We saw that when I write python 3 in terminal and then print hello world,"
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 177.04000000000002,
+      "end": 180.20000000000002,
+      "text": " then I get everything by typing manually line by line."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 180.20000000000002,
+      "end": 183.20000000000002,
+      "text": " I have to do everything manually."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 183.20000000000002,
+      "end": 184.12,
+      "text": " Type one by one."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 184.12,
+      "end": 186.36,
+      "text": " You see, first I typed hello world."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 186.36,
+      "end": 189.84,
+      "text": " After that I typed print 5 here."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 189.84,
+      "end": 192.16000000000003,
+      "text": " So, will I type things one by one?"
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 192.16000000000003,
+      "end": 194.8,
+      "text": " No, I don't need to type one by one."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 194.8,
+      "end": 196.12,
+      "text": " I can make a script."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 196.12,
+      "end": 198.72,
+      "text": " That's why I made this script named main.py."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 198.72,
+      "end": 202.24,
+      "text": " This script means that there will be line by line execution of our code."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 202.24,
+      "end": 204.68,
+      "text": " If I have written hello world first, then I will get to see that."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 204.68,
+      "end": 207.52,
+      "text": " After that, print 5 will be executed."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 207.52,
+      "end": 214.56,
+      "text": " And as I write print by like this and then run,"
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 214.56,
+      "end": 217.68,
+      "text": " then I will get to see hello world, then 5, then bye."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 217.68,
+      "end": 220.12,
+      "text": " Because the script is executing line by line."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 220.12,
+      "end": 223.76,
+      "text": " Now we don't have to go into the implementation of how print is written."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 223.76,
+      "end": 227.44,
+      "text": " If you guys want to know what other uses of print are,"
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 227.44,
+      "end": 229.48,
+      "text": " you can see that here."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 229.48,
+      "end": 233.48,
+      "text": " As soon as I took my mouse here, it will tell me to give values."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 233.48,
+      "end": 234.44,
+      "text": " It will be an object."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 234.44,
+      "end": 237.44,
+      "text": " You can also give multiple values by typing comma."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 237.44,
+      "end": 239.32,
+      "text": " For example, I typed hello world, 7."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 239.32,
+      "end": 240.24,
+      "text": " So, you see, hello world."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 240.24,
+      "end": 242.07999999999998,
+      "text": " After that, 7 is written after space."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 242.07999999999998,
+      "end": 244.16,
+      "text": " Then the next statement is executed."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 244.16,
+      "end": 245.52,
+      "text": " Then the next statement is executed."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 245.52,
+      "end": 248.52,
+      "text": " And our script will be executed line by line."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 248.52,
+      "end": 252.12,
+      "text": " Can we print only with the help of Python programming language?"
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 252.12,
+      "end": 254.12,
+      "text": " No, we can't just print."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 254.12,
+      "end": 255.52,
+      "text": " We can do a lot of things."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 255.52,
+      "end": 257.72,
+      "text": " And this is the specialty of this course."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 257.72,
+      "end": 259.92,
+      "text": " It is going to tell you what we will do."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 259.92,
+      "end": 262.72,
+      "text": " But we are starting our first Python program."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 262.72,
+      "end": 263.72,
+      "text": " We are understanding things."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 263.72,
+      "end": 264.72,
+      "text": " What is the script?"
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 264.72,
+      "end": 268.72,
+      "text": " And when we execute a command here,"
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 268.72,
+      "end": 270.92,
+      "text": " we give it to the Python interpreter line by line."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 270.92,
+      "end": 273.92,
+      "text": " Anything in RAPL, it is called RAPL."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 273.92,
+      "end": 275.52,
+      "text": " When we write Python 3 here,"
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 275.52,
+      "end": 277.72,
+      "text": " Python 3 is called RAPL."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 277.72,
+      "end": 279.52,
+      "text": " This is read, evaluate, print loop."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 279.52,
+      "end": 281.72,
+      "text": " I will give it 8 plus 9."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 281.72,
+      "end": 283.12,
+      "text": " So, it will come after writing 17."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 283.32,
+      "end": 286.12,
+      "text": " But after that, I will have to write something else again."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 286.12,
+      "end": 287.12,
+      "text": " I will get its output."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 287.12,
+      "end": 289.52,
+      "text": " As I keep writing things, I will get its output."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 289.52,
+      "end": 291.12,
+      "text": " Ideally, we don't want to do this."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 291.12,
+      "end": 296.52,
+      "text": " Ideally, we want to process the sequence of instructions from Python."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 296.52,
+      "end": 298.12,
+      "text": " We want to tell Python,"
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 298.12,
+      "end": 299.72,
+      "text": " Python, do this work."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 299.72,
+      "end": 301.32,
+      "text": " Execute this first."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 301.32,
+      "end": 302.92,
+      "text": " Then execute this after that."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 302.92,
+      "end": 303.92,
+      "text": " Then do this."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 303.92,
+      "end": 307.92,
+      "text": " And assume that I bought okra for 10 rupees."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 307.92,
+      "end": 309.72,
+      "text": " And I bought 5 kilos."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 309.72,
+      "end": 312.92,
+      "text": " Or assume that I bought okra for 17 rupees."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 312.92,
+      "end": 314.52000000000004,
+      "text": " And I bought 13 kilos."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 314.52000000000004,
+      "end": 317.52000000000004,
+      "text": " So, I will say, Python, okra was 17 rupees per kilo."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 317.52000000000004,
+      "end": 321.32,
+      "text": " And here I bought 13 kilos."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 321.32,
+      "end": 322.12,
+      "text": " So, how much is it?"
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 322.12,
+      "end": 323.32,
+      "text": " Python will tell you."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 323.32,
+      "end": 325.92,
+      "text": " You can do some computations in print like this."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 325.92,
+      "end": 327.92,
+      "text": " For multiplication, you will have to put a star."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 327.92,
+      "end": 329.92,
+      "text": " Don't put an X by mistake."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 329.92,
+      "end": 330.92,
+      "text": " You will have to put a star."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 330.92,
+      "end": 332.92,
+      "text": " For dividing, this is the same."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 332.92,
+      "end": 334.92,
+      "text": " And then plus and minus."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 334.92,
+      "end": 336.32,
+      "text": " These are simple things."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 336.32,
+      "end": 337.52000000000004,
+      "text": " So, you try this."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 337.52000000000004,
+      "end": 339.92,
+      "text": " But here, see, it costs 221 rupees."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 339.92,
+      "end": 342.12,
+      "text": " I bought vegetables from that."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 342.12,
+      "end": 345.12,
+      "text": " So, Python will do some computations like this."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 345.12,
+      "end": 347.32,
+      "text": " In the coming videos, we will learn more things."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 347.32,
+      "end": 349.12,
+      "text": " You stay in this course."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 349.12,
+      "end": 352.12,
+      "text": " I want to tell you that this course is not for anyone."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 352.12,
+      "end": 354.32,
+      "text": " If you can't stay consistent daily."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 354.32,
+      "end": 356.92,
+      "text": " Or if you want to do things in a shortcut."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 356.92,
+      "end": 358.32,
+      "text": " Then this course is not for you."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 358.32,
+      "end": 360.92,
+      "text": " Because this course demands consistency."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 360.92,
+      "end": 362.92,
+      "text": " It demands that you practice."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 362.92,
+      "end": 364.32,
+      "text": " As you are watching the videos."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 364.32,
+      "end": 365.72,
+      "text": " And give your time."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 365.72,
+      "end": 367.12,
+      "text": " Come out of the day."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 367.12,
+      "end": 369.32,
+      "text": " And complete the 100 days of code challenge."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 369.32,
+      "end": 371.32,
+      "text": " You have to go till 100 the whole day."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 371.32,
+      "end": 373.32,
+      "text": " Keep giving your attendance in the comment section."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 373.32,
+      "end": 374.12,
+      "text": " That I am present."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 374.12,
+      "end": 375.32,
+      "text": " I will see each and every comment."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 375.32,
+      "end": 377.71999999999997,
+      "text": " If you want to learn in a very short time."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 377.71999999999997,
+      "end": 378.92,
+      "text": " And learn very quickly."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 378.92,
+      "end": 380.32,
+      "text": " Learn without practicing."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 380.32,
+      "end": 381.52,
+      "text": " Then this course is not for you."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 381.52,
+      "end": 383.12,
+      "text": " Because it demands practice."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 383.12,
+      "end": 385.32,
+      "text": " There is no elevator of success."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 385.32,
+      "end": 387.71999999999997,
+      "text": " You have to take stairs for success."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 387.71999999999997,
+      "end": 389.12,
+      "text": " And these are the stairs."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 389.12,
+      "end": 392.52,
+      "text": " And you have to climb these stairs with me for 100 days."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 392.52,
+      "end": 395.12,
+      "text": " And trust me, it will be worth it at the end."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 395.12,
+      "end": 398.12,
+      "text": " I will tell you those things with my years of experience."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 398.12,
+      "end": 400.52,
+      "text": " Which took me a lot of time to learn."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 400.71999999999997,
+      "end": 401.91999999999996,
+      "text": " And from the coming videos."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 401.91999999999996,
+      "end": 403.52,
+      "text": " We will actually do coding."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 403.52,
+      "end": 405.12,
+      "text": " We will write a lot of code."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 405.12,
+      "end": 406.52,
+      "text": " Over the next few videos."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 406.52,
+      "end": 409.12,
+      "text": " And in fact over the next a lot of videos."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 409.12,
+      "end": 411.91999999999996,
+      "text": " Because we are going to do this challenge for 100 days."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 411.91999999999996,
+      "end": 413.12,
+      "text": " That's all for this video for now."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 413.12,
+      "end": 415.12,
+      "text": " If no one has accessed the playlist."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 415.12,
+      "end": 416.91999999999996,
+      "text": " Then definitely access it."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 416.91999999999996,
+      "end": 417.71999999999997,
+      "text": " Bookmark it."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 417.71999999999997,
+      "end": 418.71999999999997,
+      "text": " And save it."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 418.71999999999997,
+      "end": 420.12,
+      "text": " That's all for this video for now."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 420.12,
+      "end": 422.52,
+      "text": " Thank you so much guys for watching this video."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 422.52,
+      "end": 425.32,
+      "text": " And I will see you next time."
+    },
+    {
+      "number": "0",
+      "title": "Our_First_Python_Program_Python_Tutorial_Day_4",
+      "start": 430.52,
+      "end": 431.52,
+      "text": " Thank you so much."
+    }
+  ],
+  "text": " Guys, welcome back to 100 days of code. In today's video, we'll write our first python program. Because this is going to be a python program in which we'll understand each line. We'll have a complete understanding of what's happening in our python program. And we're going to write it from scratch. In the coming videos, we'll write very dangerous python programs from scratch. But this is going to be our first program. Let's go to the computer screen and let's get started. So I'm in my day 4 Apple and today we're going to write our first program. We had already written our first program. In fact, we have written many programs. But this is going to be the program that I'm going to write character by character, word by word from scratch. So it has a different feeling. So what do you guys do first? Write print. Now let me tell you what is print in python programming. Print is a function. What is a function? Function is basically used to perform some tasks. Print is a function to invoke any function. We use our parentheses in this way. As you can see, after writing print, I opened a parenthesis here. And after that, I can close it in this way. And whatever I write in it, I will get it printed. Suppose I write 7 here, then I will get 7 printed here. But do you know what we will do? We will write hello world. And you must have heard that hello world is python programming. When any code is written in any programming language, the first program that is written is of hello world. Now you guys see here that as soon as I wrote print hello world, a red line came. What is this? Invalid syntax. Let's run it. What is this? From the initial error? Yes, do it from the initial error. We will learn only when we eat dhokras. So here you guys see I wrote print hello world. I got an error. Do you know why this error came? When you use print in python, you have to give it a valid object. Hello world is not a valid object in the eyes of python. Python says that I do not know what hello world is. Yes, but if you enclose that thing in a double quote, then python programming knows that you are talking about a string. Hello world is a string. And let's run it and see. And we have written our first program. We are getting to see hello world. You guys are seeing the output. We are getting to see hello world. Clap. Write congratulations in the comment for yourself and for me. This is the first program that we have written character by character. Very good. So far so good. If I write print and then I write 5 and then I run, then first of all I will get hello world and then I will get 5. We had run python in terminal. We saw that when I write python 3 in terminal and then print hello world, then I get everything by typing manually line by line. I have to do everything manually. Type one by one. You see, first I typed hello world. After that I typed print 5 here. So, will I type things one by one? No, I don't need to type one by one. I can make a script. That's why I made this script named main.py. This script means that there will be line by line execution of our code. If I have written hello world first, then I will get to see that. After that, print 5 will be executed. And as I write print by like this and then run, then I will get to see hello world, then 5, then bye. Because the script is executing line by line. Now we don't have to go into the implementation of how print is written. If you guys want to know what other uses of print are, you can see that here. As soon as I took my mouse here, it will tell me to give values. It will be an object. You can also give multiple values by typing comma. For example, I typed hello world, 7. So, you see, hello world. After that, 7 is written after space. Then the next statement is executed. Then the next statement is executed. And our script will be executed line by line. Can we print only with the help of Python programming language? No, we can't just print. We can do a lot of things. And this is the specialty of this course. It is going to tell you what we will do. But we are starting our first Python program. We are understanding things. What is the script? And when we execute a command here, we give it to the Python interpreter line by line. Anything in RAPL, it is called RAPL. When we write Python 3 here, Python 3 is called RAPL. This is read, evaluate, print loop. I will give it 8 plus 9. So, it will come after writing 17. But after that, I will have to write something else again. I will get its output. As I keep writing things, I will get its output. Ideally, we don't want to do this. Ideally, we want to process the sequence of instructions from Python. We want to tell Python, Python, do this work. Execute this first. Then execute this after that. Then do this. And assume that I bought okra for 10 rupees. And I bought 5 kilos. Or assume that I bought okra for 17 rupees. And I bought 13 kilos. So, I will say, Python, okra was 17 rupees per kilo. And here I bought 13 kilos. So, how much is it? Python will tell you. You can do some computations in print like this. For multiplication, you will have to put a star. Don't put an X by mistake. You will have to put a star. For dividing, this is the same. And then plus and minus. These are simple things. So, you try this. But here, see, it costs 221 rupees. I bought vegetables from that. So, Python will do some computations like this. In the coming videos, we will learn more things. You stay in this course. I want to tell you that this course is not for anyone. If you can't stay consistent daily. Or if you want to do things in a shortcut. Then this course is not for you. Because this course demands consistency. It demands that you practice. As you are watching the videos. And give your time. Come out of the day. And complete the 100 days of code challenge. You have to go till 100 the whole day. Keep giving your attendance in the comment section. That I am present. I will see each and every comment. If you want to learn in a very short time. And learn very quickly. Learn without practicing. Then this course is not for you. Because it demands practice. There is no elevator of success. You have to take stairs for success. And these are the stairs. And you have to climb these stairs with me for 100 days. And trust me, it will be worth it at the end. I will tell you those things with my years of experience. Which took me a lot of time to learn. And from the coming videos. We will actually do coding. We will write a lot of code. Over the next few videos. And in fact over the next a lot of videos. Because we are going to do this challenge for 100 days. That's all for this video for now. If no one has accessed the playlist. Then definitely access it. Bookmark it. And save it. That's all for this video for now. Thank you so much guys for watching this video. And I will see you next time. Thank you so much."
+}

@@ -1,0 +1,1 @@
+The list methods! According to the course transcript, there are many methods of the list (Lecture 0, timestamp: 337.68-339.04).
