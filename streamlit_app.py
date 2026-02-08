@@ -3,104 +3,158 @@ import pandas as pd
 import numpy as np
 import requests
 import joblib
+import json
+import os
 from sklearn.metrics.pairwise import cosine_similarity
 
-# ---------------------------
+# ===============================
 # CONFIG
-# ---------------------------
-EMBED_MODEL = "bge-m3"
-LLM_MODEL = "deepseek-r1"     # Use your working LLM
-TOP_K = 5                     # Number of chunks to retrieve
-# ---------------------------
+# ===============================
+OLLAMA_EMBED_URL = "http://localhost:11434/api/embeddings"
+OLLAMA_GEN_URL = "http://localhost:11434/api/generate"
 
-# Load embeddings
+EMBED_MODEL = "bge-m3"
+LLM_MODEL = "llama3"
+
+EMBED_TIMEOUT = 60
+LLM_TIMEOUT = 90
+
+TOP_K = 3
+SIMILARITY_THRESHOLD = 0.25
+
+VIDEO_FOLDER = "videos"
+
+
+# ===============================
+# LOAD EMBEDDINGS
+# ===============================
 @st.cache_resource
 def load_embeddings():
     df = joblib.load("embeddings.joblib")
-    return df
+    df["embedding"] = df["embedding"].apply(np.array)
+    matrix = np.vstack(df["embedding"].values)
+    return df, matrix
 
-df = load_embeddings()
 
-# Embedding function
-def create_embedding(text_list):
-    r = requests.post("http://localhost:11434/api/embed", json={
-        "model": EMBED_MODEL,
-        "input": text_list
-    })
-    return r.json()["embeddings"]
+df, embedding_matrix = load_embeddings()
 
-# LLM inference function
-def generate_answer(prompt):
-    r = requests.post("http://localhost:11434/api/generate", json={
-        "model": LLM_MODEL,
-        "prompt": prompt,
-        "stream": False
-    })
-    output = r.json()
-    return output.get("response", "⚠️ No response from model")
 
-# Streamlit UI
-st.title("🎓 AI Teaching Assistant (RAG Powered)")
-st.write("Ask questions from your course videos!")
+# ===============================
+# EMBEDDING
+# ===============================
+def create_embedding(text: str):
+    r = requests.post(
+        OLLAMA_EMBED_URL,
+        json={
+            "model": EMBED_MODEL,
+            "prompt": text
+        },
+        timeout=EMBED_TIMEOUT
+    )
+    r.raise_for_status()
+    data = r.json()
 
-query = st.text_input("Enter your question:")
+    if "embedding" not in data:
+        raise RuntimeError(data)
+
+    return np.array(data["embedding"])
+
+
+# ===============================
+# FAST GENERATION (LLAMA3)
+# ===============================
+def generate_answer(prompt: str):
+    r = requests.post(
+        OLLAMA_GEN_URL,
+        json={
+            "model": LLM_MODEL,
+            "prompt": prompt,
+            "stream": False
+        },
+        timeout=LLM_TIMEOUT
+    )
+    r.raise_for_status()
+    return r.json()["response"]
+
+
+def sec_to_mmss(sec):
+    m = int(sec // 60)
+    s = int(sec % 60)
+    return f"{m:02d}:{s:02d}"
+
+
+# ===============================
+# UI
+# ===============================
+st.title("AI Teaching Assistant")
+
+query = st.text_input("Ask a question")
 
 if st.button("Get Answer"):
-    if query.strip() == "":
-        st.warning("Please enter a question.")
-    else:
-        with st.spinner("Thinking..."):
-            # ---------------------------
-            # 1. Embed the question
-            # ---------------------------
-            q_embedding = create_embedding([query])[0]
 
-            # ---------------------------
-            # 2. Compute similarity
-            # ---------------------------
-            similarities = cosine_similarity(
-                np.vstack(df["embedding"].values), 
-                [q_embedding]
-            ).flatten()
+    if not query.strip():
+        st.warning("Enter a question")
+        st.stop()
 
-            top_idx = similarities.argsort()[::-1][:TOP_K]
-            retrieved = df.loc[top_idx]
+    with st.spinner("Embedding question..."):
+        q_emb = create_embedding(query)
 
-            # ---------------------------
-            # 3. Build Prompt
-            # ---------------------------
-            chunks_json = retrieved[["title","number","start","end","text"]].to_json(orient="records")
+    similarities = cosine_similarity(
+        embedding_matrix,
+        [q_emb]
+    ).flatten()
 
-            prompt = f"""
-You are a helpful Data Science Teaching Assistant. Use only the following chunks to answer:
+    best_score = similarities.max()
 
-{chunks_json}
+    if best_score < SIMILARITY_THRESHOLD:
+        st.error("This question is outside the course content.")
+        st.stop()
+
+    idx = similarities.argsort()[::-1][:TOP_K]
+    retrieved = df.loc[idx]
+
+    prompt = f"""
+You are a Data Science Teaching Assistant.
+
+Use ONLY the transcript chunks below.
+
+{retrieved[['title','number','start','end','text']].to_json(orient='records')}
 
 User Question: "{query}"
 
 Rules:
-1. Cite which lecture & timestamp contains the answer.
-2. Answer in a human, friendly way.
-3. If question is outside the course, say: "This is outside the course content."
+- Answer only from the content above
+- Mention lecture number and timestamp
+- If not answerable, say it is outside the course
 """
 
-            # ---------------------------
-            # 4. Generate answer
-            # ---------------------------
-            answer = generate_answer(prompt)
+    with st.spinner("Generating answer..."):
+        answer = generate_answer(prompt)
 
-        # ---------------------------
-        # Display answer
-        # ---------------------------
-        st.subheader("💡 Answer")
-        st.write(answer)
+    st.subheader("Answer")
+    st.write(answer)
 
-        # ---------------------------
-        # Display Sources
-        # ---------------------------
-        st.subheader("📚 Source Chunks Used")
+    st.subheader("Sources")
 
-        for _, row in retrieved.iterrows():
-            with st.expander(f"Lecture {row['number']} — {row['title']}"):
-                st.write(f"**Timestamp:** {row['start']}s → {row['end']}s")
-                st.write(row["text"])
+    for _, row in retrieved.iterrows():
+        lecture_num = str(row["number"])
+        start_time = int(row["start"])
+
+        st.markdown(
+            f"**Lecture {lecture_num}: {row['title']}**  \n"
+            f"Time: `{sec_to_mmss(row['start'])} → {sec_to_mmss(row['end'])}`"
+        )
+
+        video_file = None
+        for f in os.listdir(VIDEO_FOLDER):
+            if f.startswith(lecture_num) and f.endswith(".mp4"):
+                video_file = os.path.join(VIDEO_FOLDER, f)
+                break
+
+        if video_file:
+            st.video(video_file, start_time=start_time)
+        else:
+            st.warning("Video file not found for this lecture.")
+
+        st.write(row["text"])
+        st.divider()
